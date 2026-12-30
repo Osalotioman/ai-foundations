@@ -23,6 +23,8 @@ dependencies = [
     "pandas >= 2.2.2",
     "plotly == 5.24.1",
     "typeguard == 4.4.4",
+    # 0.2.3 needs protobuf >= 7.36.1; xmanager (via kauldron) pins protobuf < 7
+    "sentencepiece < 0.2.3",
 ]
 
 [project.urls]
