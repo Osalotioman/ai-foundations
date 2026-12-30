@@ -15,7 +15,7 @@ dependencies = [
     "gemma == 4.0.1",
     "IPython >= 7.34.0",
     "jax == 0.11.1",
-    # "kauldron >= 1.4.4",
+    "kauldron >= 1.4.4",
     "keras == 3.13.2",
     "keras_hub == 0.26.0",
     "numpy >= 2.1.0",
